@@ -2,7 +2,7 @@
 
 import yfinance as yf
 
-stock = yf.Ticker("GOOGL")
+stock = yf.Ticker("GOOGL", "MSFT", "")
 current_price = stock.history(period="1d")["Close"].iloc[-1]
 info = stock.info
 
